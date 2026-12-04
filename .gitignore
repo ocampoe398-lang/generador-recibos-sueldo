@@ -1,0 +1,27 @@
+# Entornos virtuales y compilados Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Compilación ejecutable Windows
+build/
+dist/
+*.spec
+
+# Datos locales, historial SQLite y recibos generados (nunca subir datos reales)
+data/
+RECIBOS/
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.pdf
+
+# Sistema operativo / IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
